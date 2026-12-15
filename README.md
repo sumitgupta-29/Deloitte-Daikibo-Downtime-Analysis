@@ -23,6 +23,7 @@ Tableau, Microsoft Excel
 **Result:** **Daikibo Factory Seiko** had the most downtime (480 mins), and **LaserWelder** was the device type behind it.
 
 ![Dashboard](dashboard.png)
+*Summary chart of the results from my Tableau dashboard.*
 
 ## Task 2: Pay Equality Classification (Excel)
 
